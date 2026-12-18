@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Siamese Cheung's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 46, Total Commits  : 6404, Total PRs: 1263, Total Issues: 33, Contributed to (last year): 25</desc>
+        <desc id="descId">Total Stars Earned: 46, Total Commits  : 6446, Total PRs: 1273, Total Issues: 33, Contributed to (last year): 25</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 69.33528808233098;
+        stroke-dashoffset: 69.32109531219588;
       }
     }
   
